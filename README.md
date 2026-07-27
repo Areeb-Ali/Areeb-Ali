@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://areebalikhan.com/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/areebali-khan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:areebithink@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:areeb@areebalikhan.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://calendly.com/areebithink/30min"><img src="https://img.shields.io/badge/Book_a_Call-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Calendly"></a>
 </p>
 
@@ -21,21 +21,21 @@
 
 ---
 
-## 🧠 About Me
+## About Me
 
 I work at the intersection of **crypto markets** and **product development** — a rare combination that lets me bridge the gap between what traders *actually need* and what gets built.
 
-- 🚀 **Crypto Product Strategist** at **iTechGemini**, owning product strategy across multiple crypto apps — including **Chart AI (100K+ downloads)**.
-- 📈 **5+ years** of active crypto trading, **1 year** in US equities, and hands-on **prop-firm** experience — real understanding of market structure, macro, and trader psychology.
-- 🎙️ **Key Opinion Leader (KOL)** at **MEXC Global**, delivering transparent, data-driven insights to a trading community.
-- 🧮 **ACCA** candidate — pairing financial rigor with real-world market experience.
-- 🧪 My philosophy: *"Never invest in — or ship — a product you can't understand."* I test every feature against **live market conditions** before it goes out.
+- **Crypto Product Strategist** at **iTechGemini**, owning product strategy across multiple crypto apps — including **Chart AI (100K+ downloads)**.
+- **5+ years** of active crypto trading, **1 year** in US equities, and hands-on **prop-firm** experience — real understanding of market structure, macro, and trader psychology.
+- **Key Opinion Leader (KOL)** at **MEXC Global**, delivering transparent, data-driven insights to a trading community.
+- **ACCA** candidate — pairing financial rigor with real-world market experience.
+- My philosophy: *"Never invest in — or ship — a product you can't understand."* I test every feature against **live market conditions** before it goes out.
 
-> 🎯 **Open to roles in:** Product Management · Crypto / Fintech · Trading Strategy · Growth
+> **Open to roles in:** Product Management · Crypto / Fintech · Trading Strategy · Growth
 
 ---
 
-## 🛠️ Featured Work
+## Featured Work
 
 | Project | Description | Status | Stack |
 | ------- | ----------- | ------ | ----- |
@@ -46,18 +46,18 @@ I work at the intersection of **crypto markets** and **product development** —
 
 ---
 
-## ⚙️ What I Bring
+## What I Bring
 
-**🧭 Product**
+**Product**
 `Product Strategy` · `PRD Writing` · `Feature Prioritization` · `Roadmap Ownership` · `User Research` · `Competitor Analysis` · `ASO`
 
-**📊 Crypto & Trading**
+**Crypto & Trading**
 `Technical Analysis` · `Narrative Research` · `Macro Analysis` · `On-Chain` · `DeFi` · `Spot / Futures` · `Prop Trading`
 
-**💻 Technical**
+**Technical**
 `React` · `Python` · `REST APIs` · `SQL` · `Git` · `Figma` · `Data Analysis`
 
-**💰 Finance**
+**Finance**
 `ACCA (In Progress)` · `Financial Modeling` · `Valuation` · `Risk Assessment`
 
 <p align="left">
@@ -66,20 +66,20 @@ I work at the intersection of **crypto markets** and **product development** —
 
 ---
 
-## 📈 GitHub Stats
+## GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Areeb-Ali&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Areeb-Ali&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Areeb-Ali&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=86400" alt="GitHub stats" />
+  <img height="165" src="https://streak-stats.demolab.com/?user=Areeb-Ali&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Areeb-Ali&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Areeb-Ali&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Top languages" />
 </p>
 
 ---
 
-## 🎓 Experience & Education
+## Experience & Education
 
 - **iTechGemini Pvt Ltd** — Crypto Product Strategist *(Nov 2025 – Present)* · Crypto Product Intern *(Aug – Oct 2025)*
 - **MEXC Global** — Crypto Analyst & Key Opinion Leader *(Sep 2025 – Feb 2026)*
@@ -88,13 +88,13 @@ I work at the intersection of **crypto markets** and **product development** —
 
 ---
 
-## 🤝 Let's Connect
+## Let's Connect
 
 I'm building crypto products from the *inside* — as someone who actually uses them. Whether it's a product role, a trading-tool collaboration, or research partnership, I usually reply within **24 hours**.
 
 <p align="left">
-  <a href="https://areebalikhan.com/">🌐 areebalikhan.com</a> &nbsp;•&nbsp;
-  <a href="https://www.linkedin.com/in/areebali-khan">💼 LinkedIn</a> &nbsp;•&nbsp;
-  <a href="mailto:areebithink@gmail.com">📧 areebithink@gmail.com</a> &nbsp;•&nbsp;
-  <a href="https://calendly.com/areebithink/30min">📅 Book a call</a>
+  <a href="https://areebalikhan.com/">areebalikhan.com</a> &nbsp;•&nbsp;
+  <a href="https://www.linkedin.com/in/areebali-khan">LinkedIn</a> &nbsp;•&nbsp;
+  <a href="mailto:areeb@areebalikhan.com">areeb@areebalikhan.com</a> &nbsp;•&nbsp;
+  <a href="https://calendly.com/areebithink/30min">Book a call</a>
 </p>
