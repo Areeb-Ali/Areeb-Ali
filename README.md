@@ -69,12 +69,16 @@ I work at the intersection of **crypto markets** and **product development** —
 ## GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Areeb-Ali&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&cache_seconds=86400" alt="GitHub stats" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=Areeb-Ali&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img src="https://img.shields.io/github/followers/Areeb-Ali?label=Followers&style=for-the-badge&color=0e75b6&logo=github" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/Areeb-Ali?label=Stars&style=for-the-badge&color=0e75b6&logo=github" alt="Stars" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Areeb-Ali&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400" alt="Top languages" />
+  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Areeb-Ali&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Areeb-Ali&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
 </p>
 
 ---
