@@ -21,6 +21,12 @@
 
 ---
 
+## Contents
+
+[About Me](#about-me) · [Featured Work](#featured-work) · [What I Bring](#what-i-bring) · [GitHub Stats](#github-stats) · [Experience & Education](#experience--education) · [Let's Connect](#lets-connect)
+
+---
+
 ## About Me
 
 I work at the intersection of **crypto markets** and **product development** — a rare combination that lets me bridge the gap between what traders *actually need* and what gets built.
