@@ -39,6 +39,8 @@ I work at the intersection of **crypto markets** and **product development** —
 
 > **Open to roles in:** Product Management · Crypto / Fintech · Trading Strategy · Growth
 
+**Currently:** Owning product strategy for Chart AI · Building a rules-based crypto algo (live Q3 2026) · Publishing market narrative research.
+
 ---
 
 ## Featured Work
