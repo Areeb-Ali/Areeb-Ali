@@ -49,7 +49,7 @@ I work at the intersection of **crypto markets** and **product development** —
 | ------- | ----------- | ------ | ----- |
 | **[Chart AI](https://play.google.com/store/apps/details?id=com.itechgemini.ai_chart)** | Crypto charting & analysis app with automated multi-timeframe pattern recognition + AI market analysis. | 🟢 Live · 100K+ downloads | Product Strategy · UX · ASO |
 | **[Crypto Narrative Terminal](https://sentimentsanalyzer.areebalikhan.com/)** | AI sentiment & narrative intelligence — 0–100 sentiment index, Bloomberg-style live terminal, daily email brief. | 🟢 Live | Python · FastAPI · CryptoBERT · Docker |
-| **Crypto Macro Intelligence** | Connects global macro events (DXY, M2 liquidity, Fed policy) to crypto market risk environment. | 🟡 Private / Demo | Data Analysis · Macro Research |
+| **[Crypto Macro Intelligence](https://macro.areebalikhan.com/)** | Real-time macro regime & risk score — synthesizes DXY, rates, inflation, growth, and central bank policy into one explainable score, updated throughout the day. | 🟢 Live | Data Analysis · Macro Research |
 | **Crypto Algo** | Rules-based algorithmic trading system backtested across 2020–2025. | 🔨 In Development · Live Q3 2026 | Python · Backtesting |
 
 ---
