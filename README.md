@@ -1,112 +1,107 @@
-<img alt="Banner" style="border-radius:16px;" src="./Images/background.png">
+<div align="center">
 
-<h1 align="center">Hi, I'm Areeb Ali Khan 👋</h1>
+# AREEB ALI KHAN
+### <font color="#FF2E38">CRYPTO PRODUCT LEAD · TRADER · BUILDER</font>
 
-<p align="center">
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&center=true&vCenter=true&width=650&lines=Crypto+Product+Strategist;Feature+Design+%26+Roadmap+Ownership;5%2B+Years+Trading+%7C+ACCA+%7C+Fintech;I+don't+just+manage+crypto+products+%E2%80%94+I+trade+them" alt="Typing SVG" />
-  </a>
-</p>
+`Crypto markets` × `Product` × `Research`
 
-<p align="center">
-  <a href="https://areebalikhan.com/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/areebali-khan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:areeb@areebalikhan.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <a href="https://calendly.com/areebithink/30min"><img src="https://img.shields.io/badge/Book_a_Call-006BFF?style=for-the-badge&logo=calendly&logoColor=white" alt="Calendly"></a>
-</p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Areeb-Ali&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
+[[![Portfolio](https://img.shields.io/badge/Portfolio-E50914?style=for-the-badge&logo=google-chrome&logoColor=white)](https://areebalikhan.com)](https://areebalikhan.com)
+[[!LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)](https://linkedin.com)
+[[!ARIB Research](https://img.shields.io/badge/ARIB_Research-8B0000?style=for-the-badge&logo=compass&logoColor=white)](https://aribresearch.com)](https://aribresearch.com)
+[[!Email](https://img.shields.io/badge/Email-121212?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@areebalikhan.com)](mailto:contact@areebalikhan.com)
 
 ---
 
-## Contents
+</div>
 
-[About Me](#about-me) · [Featured Work](#featured-work) · [What I Bring](#what-i-bring) · [GitHub Stats](#github-stats) · [Experience & Education](#experience--education) · [Let's Connect](#lets-connect)
+## <font color="#FF2E38">01 / WHAT I DO</font>
 
----
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
 
-## About Me
+### 📊 <font color="#FF2E38">Crypto Product</font>
+* **Lead Product Strategist** driving apps with **100k+ downloads each**
+* **Chart AI & Trade AI** integration and automated market execution
+* Microstructure & Order Flow analytics engine design
 
-I work at the intersection of **crypto markets** and **product development** — a rare combination that lets me bridge the gap between what traders *actually need* and what gets built.
+</td>
+<td width="50%" valign="top">
 
-- **Crypto Product Strategist** at **iTechGemini**, owning product strategy across multiple crypto apps — including **Chart AI (100K+ downloads)**.
-- **5+ years** of active crypto trading, **1 year** in US equities, and hands-on **prop-firm** experience — real understanding of market structure, macro, and trader psychology.
-- **Key Opinion Leader (KOL)** at **MEXC Global**, delivering transparent, data-driven insights to a trading community.
-- **ACCA** candidate — pairing financial rigor with real-world market experience.
-- My philosophy: *"Never invest in — or ship — a product you can't understand."* I test every feature against **live market conditions** before it goes out.
+### 📈 <font color="#FF2E38">Market Research</font>
+* **Derivatives** positioning, Open Interest & CVD dynamic analysis
+* **Macro Regimes** & systemic crypto capital flow tracking
+* **On-Chain Intelligence** & liquidity distribution metrics
 
-> **Open to roles in:** Product Management · Crypto / Fintech · Trading Strategy · Growth
-
-**Currently:** Owning product strategy for Chart AI · Building a rules-based crypto algo (live Q3 2026) · Publishing market narrative research.
-
----
-
-## Featured Work
-
-| Project | Description | Status | Stack |
-| ------- | ----------- | ------ | ----- |
-| **[Chart AI](https://play.google.com/store/apps/details?id=com.itechgemini.ai_chart)** | Crypto charting & analysis app with automated multi-timeframe pattern recognition + AI market analysis. | 🟢 Live · 100K+ downloads | Product Strategy · UX · ASO |
-| **[Crypto Narrative Terminal](https://sentimentsanalyzer.areebalikhan.com/)** | AI sentiment & narrative intelligence — 0–100 sentiment index, Bloomberg-style live terminal, daily email brief. | 🟢 Live | Python · FastAPI · CryptoBERT · Docker |
-| **[Crypto Macro Intelligence](https://macro.areebalikhan.com/)** | Real-time macro regime & risk score — synthesizes DXY, rates, inflation, growth, and central bank policy into one explainable score, updated throughout the day. | 🟢 Live | Data Analysis · Macro Research |
-| **Crypto Algo** | Rules-based algorithmic trading system backtested across 2020–2025. | 🔨 In Development · Live Q3 2026 | Python · Backtesting |
+</td>
+</tr>
+</table>
 
 ---
 
-## What I Bring
+## <font color="#FF2E38">02 / ARIB RESEARCH</font>
+#### <font color="#8B0000">INDEPENDENT CRYPTO MARKET INTELLIGENCE</font>
 
-**Product**
-`Product Strategy` · `PRD Writing` · `Feature Prioritization` · `Roadmap Ownership` · `User Research` · `Competitor Analysis` · `ASO`
+<table width="100%">
+<tr>
+<td width="50%">
 
-**Crypto & Trading**
-`Technical Analysis` · `Narrative Research` · `Macro Analysis` · `On-Chain` · `DeFi` · `Spot / Futures` · `Prop Trading`
+#### ⚡ Derivatives
+Positioning, leverage & funding rate metrics
 
-**Technical**
-`React` · `Python` · `REST APIs` · `SQL` · `Git` · `Figma` · `Data Analysis`
+</td>
+<td width="50%">
 
-**Finance**
-`ACCA (In Progress)` · `Financial Modeling` · `Valuation` · `Risk Assessment`
+#### 📉 Technical
+Trend identification & structural market analysis
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,python,fastapi,docker,postgres,git,figma,html,css,js" alt="Tech stack" />
-</p>
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+#### 🌐 Macro
+Global market regimes & liquidity shifts
+
+</td>
+<td width="50%">
+
+#### 🗣️ Narrative
+Sentiment cycles & attention metrics
+
+</td>
+</tr>
+<tr>
+<td width="50%">
+
+#### 🔗 On-chain
+Capital movements & exchange flows
+
+</td>
+<td width="50%">
+
+#### 💧 Liquidity
+Market depth, order book & execution dynamics
+
+</td>
+</tr>
+</table>
 
 ---
 
-## GitHub Stats
+## <font color="#FF2E38">03 / GITHUB METRICS</font>
 
-<p align="center">
-  <img src="https://img.shields.io/github/followers/Areeb-Ali?label=Followers&style=for-the-badge&color=0e75b6&logo=github" alt="Followers" />
-  <img src="https://img.shields.io/github/stars/Areeb-Ali?label=Stars&style=for-the-badge&color=0e75b6&logo=github" alt="Stars" />
-</p>
+<div align="center">
 
-<p align="center">
-  <img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Areeb-Ali&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
+<img src="https://github-readme-stats.vercel.app/api?username=Areeb-Ali&show_icons=true&theme=dark&title_color=FF2E38&text_color=ffffff&bg_color=121212&border_color=8B0000&hide_border=false" alt="GitHub Stats" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Areeb-Ali&layout=compact&theme=dark&title_color=FF2E38&text_color=ffffff&bg_color=121212&border_color=8B0000&hide_border=false" alt="Top Languages" width="48%" />
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Areeb-Ali&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
-</p>
+</div>
 
 ---
 
-## Experience & Education
+<div align="center">
 
-- **iTechGemini Pvt Ltd** — Crypto Product Strategist *(Nov 2025 – Present)* · Crypto Product Intern *(Aug – Oct 2025)*
-- **MEXC Global** — Crypto Analyst & Key Opinion Leader *(Sep 2025 – Feb 2026)*
-- **ACCA** — Accounting & Finance *(In Progress)* · via Mirchawala's Hub of Accountancy
-- **Saylani Mass IT Training (SMIT)** — Front-End Web Development
+**<font color="#FF2E38">BUILDING TOOLS FOR PEOPLE WHO TRADE MARKETS.</font>**
 
----
-
-## Let's Connect
-
-I'm building crypto products from the *inside* — as someone who actually uses them. Whether it's a product role, a trading-tool collaboration, or research partnership, I usually reply within **24 hours**.
-
-<p align="left">
-  <a href="https://areebalikhan.com/">areebalikhan.com</a> &nbsp;•&nbsp;
-  <a href="https://www.linkedin.com/in/areebali-khan">LinkedIn</a> &nbsp;•&nbsp;
-  <a href="mailto:areeb@areebalikhan.com">areeb@areebalikhan.com</a> &nbsp;•&nbsp;
-  <a href="https://calendly.com/areebithink/30min">Book a call</a>
-</p>
+</div>
